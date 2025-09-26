@@ -1,0 +1,205 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Apple AirPods Pro 2nd gen",
+      "description": "Apple AirPods Pro 2nd Gen with MagSafe Charging Case",
+      "price": 399.99,
+      "brand": "Apple",
+      "color": "White",
+      "category":"Earbuds",
+      "img": "/k4dafzhwhgcn5tnoylrw.webp"
+    },
+    {
+      "id": 2,
+      "name": "Canon EOS R5",
+      "description": "The Canon EOS R5 is a game-changer for professional photographers.",
+      "price": 3899.99,
+      "brand": "Canon",
+      "color": "Black",
+      "category": "Cameras",
+      "img": "/r5h370zuujvrw461c6wy.webp"
+    },
+    {
+      "id": 3,
+      "name": "PlayStation 5",
+      "description": "The PlayStation 5 takes gaming to the next level with lightning-fast loading and an all-new generation of incredible PlayStation games.",
+      "price": 499.99,
+      "brand": "Sony",
+      "color": "White & Black",
+      "category": "Accessories",
+      "img": "/dd3l13vfoartrgbvkkh5.webp"
+    },
+    {
+      "id": 4,
+      "name": "Samsung Galaxy S23",
+      "description": "The Samsung Galaxy S23 offers an epic camera, sleek design, and powerful processor.",
+      "price": 799.99,
+      "brand": "Samsung",
+      "color": "Lavender",
+      "category": "Smartphones",
+      "img": "/xjd4eprpwqs7odbera1w.webp"
+    },
+    {
+      "id": 5,
+      "name": "ASUS ROG Zephyrus G16",
+      "description": "The ASUS ROG Zephyrus G16 gaming laptop combines power with portability.",
+      "price": 1999.99,
+      "brand": "ASUS",
+      "color": "Black",
+      "category": "Laptops",
+      "img": "/wig1urqgnkeyp4t2rtso.webp"
+    },
+    {
+      "id": 6,
+      "name": "Garmin Venu 2",
+      "description": "The Garmin Venu 2 smart watch helps you connect to your mind and body.",
+      "price": 349.99,
+      "brand": "Garmin",
+      "color": "Black",
+      "category": "Smartwatches",
+      "img": "/hdfi4u3fmprazpnrnaga.webp"
+    },
+    {
+      "id": 7,
+      "name": "Sony WF-1000XM5",
+      "description": "The Sony WF-1000XM5 true wireless earbuds offer the best noise-cancelling performance.",
+      "price": 299.99,
+      "brand": "Sony",
+      "color": "Black",
+      "category": "Earbuds",
+      "img": "/e3zjaupyumdkladmytke.webp"
+    },
+    {
+      "id": 8,
+      "name": "Samsung Projector 4K",
+      "description": "The Samsung Projector 4K offers an immersive cinematic experience.",
+      "price": 1499.99,
+      "brand": "Samsung",
+      "color": "White",
+      "category": "Accessories",
+      "img": "/qqdcly8a8vkyciy9g0bw.webp"
+    },
+    {
+      "id": 9,
+      "name": "Bose QuietComfort 45",
+      "description": "The Bose QuietComfort 45 headphones bring the perfect balance of quiet, comfort, and sound.",
+      "price": 329.99,
+      "brand": "Bose",
+      "color": "Black",
+      "category": "Headphones",
+      "img": "/m16coelz8ivkk9f0nwrz.webp"
+    },
+    {
+      "id": 10,
+      "name": "MacBook Pro 16",
+      "description": "The MacBook Pro 16, powered by Apple M1 Pro and M1 Max chips, delivers groundbreaking performance.",
+      "price": 2499.99,
+      "brand": "Apple",
+      "color": "Space Gray",
+      "category": "Laptops",
+      "img": "/rzri7kytphxalrm9rubd.webp"
+    },
+    {
+      "id": 11,
+      "name": "Smart speaker gray",
+      "description": "Sony speaker 2nd Gen with MagSafe Charging Case",
+      "price": 39,
+      "brand": "Sony",
+      "color": "Gray",
+      "category": "Speakers",
+      "img": "/product_img2_AWO4fOClik.webp"
+    },
+    {
+      "id": 12,
+      "name": "Huawei  Smartwatches",
+      "description": "The Huawei  Smartwatches helps you connect to your mind and body.",
+      "price": 49,
+      "brand": "Huawei",
+      "color": "White",
+      "category": "Smartwatches",
+      "img": "/product_img3_Qf17HyDbu.webp"
+    },
+    {
+      "id": 13,
+      "name": "Wireless headphones",
+      "description": "The Apple QuietComfort 45 headphones bring the perfect balance of quiet, comfort, and sound.",
+      "price": 49.99,
+      "brand": "Apple",
+      "color": "White",
+      "category": "Headphones",
+      "img": "/product_img4_1wRPbHHZU.webp"
+    },
+    {
+      "id": 14,
+      "name": "Bluetooth Speaker",
+      "description": "The Samsung Galaxy S23 offers an epic speakers, sleek design, and powerful processor.",
+      "price": 79.99,
+      "brand": "Samsung",
+      "color": "Black",
+      "category": "Speakers",
+      "img": "/product_img5_YLUVETXsy.webp"
+    },
+    {
+      "id": 15,
+      "name": "Security Camera",
+      "description": "The Tapo security camera , High quality for security.",
+      "price": 1998,
+      "brand": "Tabo",
+      "color": "White",
+      "category": "Cameras",
+      "img": "/product_img6_Z54Balhvl.webp"
+    },
+    {
+      "id": 16,
+      "name": "Smart Pen for iPad",
+      "description": "The Apple Smart Pen for iPadh helps you to write easly in your ipad.",
+      "price": 349.99,
+      "brand": "Apple",
+      "color": "White",
+      "category": "Accessories",
+      "img": "/product_img7_S8qGG1Wk62.webp"
+    },
+    {
+      "id": 17,
+      "name": "Home Theater",
+      "description": "The Sony WF-1000XM5 true Home Theatre offer the best noise-cancelling performance.",
+      "price": 299.99,
+      "brand": "Sony",
+      "color": "Black",
+      "category": "Home",
+      "img": "/product_img8_82RprmPIX.webp"
+    },
+    {
+      "id": 18,
+      "name": "Apple Smart Watch",
+      "description": "The Apple  Smartwatches helps you connect to your mind and body.",
+      "price": 49.99,
+      "brand": "Apple",
+      "color": "Black",
+      "category": "Smartwatches",
+      "img": "/product_img10_js-tL64N-.webp"
+    },
+    {
+      "id": 19,
+      "name": "Ergonomic Mouse",
+      "description": "The Bose Mouse  bring the perfect balance of quiet, comfort.",
+      "price": 29.99,
+      "brand": "Bose",
+      "color": "White",
+      "category": "Accessories",
+      "img": "/product_img11_lM7E_dm0r.webp"
+    },
+    {
+      "id": 20,
+      "name": "Smart Home Cleaner",
+      "description": "The Smart Home Cleaner, with high performmance",
+      "price": 2499.99,
+      "brand": "ILife",
+      "color": "Black",
+      "category": "Home",
+      "img": "/product_img12_o_Scyzqhc.webp"
+    }
+       
+  ]
+}
